@@ -1,0 +1,38 @@
+/* Wallace + Wallace content and layout additions (shared by all updated door pages) */
+h2.wwx-bar,div.wwx-bar{width:100%;box-sizing:border-box;background:#343434!important;color:#fff!important;border-radius:20px;text-align:center;padding:16px 20px;font-weight:700!important;text-transform:uppercase!important;font-size:24px!important;line-height:1.2!important;margin:28px 0 0!important}
+.wwx-tiles-wrap>h2.wwx-bar{margin:28px 0 15px!important}
+.wwx-textcard{padding-block-start:26px!important;padding-block-end:30px!important}
+@media(max-width:767px){h2.wwx-bar,div.wwx-bar{width:auto!important;font-size:20px!important;margin-left:12px!important;margin-right:12px!important}.wwx-tiles-wrap>h2.wwx-bar{margin-left:12px!important;margin-right:12px!important}}
+.wwx{width:100%}
+.wwx p{margin:0 0 1em}
+.wwx h2{font-size:24px;line-height:1.25;font-weight:700;color:#333;margin:1.7em 0 .5em;text-transform:none}
+.wwx h3{font-size:19px;line-height:1.3;font-weight:700;color:#333;margin:1.5em 0 .4em;text-transform:none}
+.wwx h4{font-size:17px;line-height:1.3;font-weight:700;color:#333;margin:1.3em 0 .3em;text-transform:none}
+.wwx>:first-child{margin-top:0}
+.wwx ul,.wwx ol{margin:0 0 1em 1.25em;padding:0}
+.wwx li{margin:0 0 .45em}
+.wwx a{color:#E72038}
+.wwx .wwx-btns{margin:1.2em 0 1.6em}
+.wwx a.wwx-btn{display:inline-block;border:2px solid #E72038;color:#E72038;border-radius:6px;padding:9px 16px;font-weight:700;text-decoration:none;margin:0 10px 10px 0;background:#fff;line-height:1.2}
+.wwx a.wwx-btn:hover{background:#E72038;color:#fff}
+.wwx .wwx-tablewrap{overflow-x:auto;margin:.5em 0 1.4em}
+.wwx table{width:100%!important;border-collapse:collapse!important;border:0!important;font-size:15px!important;margin:0!important}
+.wwx table th{background:#343434!important;color:#fff!important;text-align:left!important;padding:10px 12px!important;font-weight:700!important;border:0!important}
+.wwx table td{padding:10px 12px!important;border:0!important;border-bottom:1px solid #e1e1e1!important;color:#333!important;background:#fff!important}
+.wwx table tbody tr:nth-child(even) td{background:#f6f6f6!important}
+@media(max-width:640px){.wwx h2{font-size:21px}.wwx h3{font-size:18px}}
+.wwx-bar{background:#343434;color:#fff;border-radius:20px;text-align:center;padding:16px 20px;font-weight:700;text-transform:uppercase;font-size:24px;line-height:1.2;margin:0 0 16px}
+.wwx-card{background:#fff;border-radius:20px;box-shadow:0 4px 10px rgba(0,0,0,.18);padding:40px 60px}
+.wwx-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
+.wwx-tile{display:flex;gap:22px;align-items:flex-start}
+.wwx-tile .wwx-img{flex:0 0 42%;max-width:42%}
+.wwx-tile>div:last-child{flex:1;min-width:0}
+.wwx-tile img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.wwx-tile h3{font-size:18px;line-height:1.25;font-weight:700;color:#333;margin:0 0 10px;text-transform:none}
+.wwx-tile p{font-size:14px;line-height:1.5;color:#333;margin:0 0 14px}
+.wwx-tile a.wwx-more{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#343434;text-decoration:none}
+.wwx-tile a.wwx-more:after{content:" \203A";font-size:16px;vertical-align:-1px}
+.wwx-tile a.wwx-more:hover{color:#E72038}
+@media(max-width:1024px){.wwx-card{padding:28px 24px}.wwx-grid{gap:28px 28px}}
+@media(max-width:767px){.wwx-tiles-wrap .wwx-card{margin:0 12px}.wwx-grid{grid-template-columns:1fr}.wwx-tile{flex-direction:column;gap:14px}.wwx-tile .wwx-img{flex:none;max-width:100%;width:100%}.wwx-tile img{aspect-ratio:16/10}.wwx-bar{font-size:20px}}
+header .elementor-sticky--fixed,header .elementor-sticky{max-width:100%}@media(max-width:1024px){header .elementor-sticky{width:100%!important;inset-inline-start:0!important}}
