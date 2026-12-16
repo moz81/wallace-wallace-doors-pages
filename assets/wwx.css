@@ -36,3 +36,16 @@ h2.wwx-bar,div.wwx-bar{width:100%;box-sizing:border-box;background:#343434!impor
 @media(max-width:1024px){.wwx-card{padding:28px 24px}.wwx-grid{gap:28px 28px}}
 @media(max-width:767px){.wwx-tiles-wrap .wwx-card{margin:0 12px}.wwx-grid{grid-template-columns:1fr}.wwx-tile{flex-direction:column;gap:14px}.wwx-tile .wwx-img{flex:none;max-width:100%;width:100%}.wwx-tile img{aspect-ratio:16/10}.wwx-bar{font-size:20px}}
 header .elementor-sticky--fixed,header .elementor-sticky{max-width:100%}@media(max-width:1024px){header .elementor-sticky{width:100%!important;inset-inline-start:0!important}}
+
+/* hero subtitle: match residential/commercial/repair pages */
+.elementor-element-203897d5 p{font-size:22px!important;line-height:1.1!important}
+
+/* openers intro card: breadcrumb + image left, text right (matches repair pages) */
+.wwx-opcard{flex-direction:column!important;align-items:stretch!important;padding:50px 60px!important;gap:20px!important}
+.wwx-opintro{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;align-items:start}
+@media(max-width:767px){.wwx-opcard{padding:28px 20px!important}.wwx-opintro{grid-template-columns:1fr}.wwx-opintro .image-with-brackets{display:none}}
+
+/* openers: text left, photo right (two columns) */
+.wwx-cols{display:grid;grid-template-columns:1fr 320px;gap:0 50px;align-items:start}
+.wwx-cols-photo{width:100%;height:auto;border-radius:12px;box-shadow:3px 3px 5px rgba(0,0,0,.2);display:block}
+@media(max-width:767px){.wwx-cols{grid-template-columns:1fr}.wwx-cols-img{display:none}}
